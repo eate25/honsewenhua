@@ -1,0 +1,251 @@
+/* changzhengchufa.css - 长征出发于都主题样式 */
+
+:root {
+    --primary-color: #c72a2a; /* 主色调：红色 */
+    --secondary-color: #d4af37; /* 副色调：金黄色 */
+    --bg-color: #ffffff; /* 白色背景 */
+    --text-color: #333333; /* 深灰色文字 */
+    --card-bg: #ffffff; /* 卡片背景：白色 */
+    --border-color: #e0e0e0; /* 浅灰色边框 */
+    --shadow-color: rgba(199, 42, 42, 0.1); /* 红色阴影 */
+    --accent-red: #b71c1c; /* 强调红色 */
+    --accent-gold: #ffd700; /* 强调金色 */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 导航栏样式 - 红色背景 */
+.navbar {
+    background: linear-gradient(135deg, #8b0000, #a52a2a);
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(139, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo i {
+    margin-right: 10px;
+    font-size: 1.8rem;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover, .menu a.active {
+    background-color: var(--accent-gold);
+    color: var(--accent-red);
+}
+
+/* 主内容区 */
+.main-content {
+    padding: 40px 0;
+}
+
+/* 英雄区 */
+.hero {
+    background: linear-gradient(rgba(199, 42, 42, 0.8), rgba(199, 42, 42, 0.8)), url('images/long-march-hero-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 图片画廊 */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.image-card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-caption {
+    padding: 20px;
+}
+
+.image-caption h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.image-caption p {
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+/* 章节样式 */
+.history-section,
+.departure-section,
+.significance-section {
+    margin-bottom: 50px;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.history-section h2,
+.departure-section h2,
+.significance-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.history-section h2 i,
+.departure-section h2 i,
+.significance-section h2 i {
+    margin-right: 10px;
+    color: var(--secondary-color);
+}
+
+.history-section p,
+.departure-section p,
+.significance-section p {
+    margin-bottom: 15px;
+    text-indent: 2em;
+}
+
+/* 页脚 */
+.footer {
+    background: #333;
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .image-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu li {
+        margin: 5px 10px;
+    }
+}

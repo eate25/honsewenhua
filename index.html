@@ -1,0 +1,122 @@
+<!-- 首页页面 -->
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="江西红色文化宣传网站 - 弘扬井冈山精神、苏区精神">
+    <title>红土情深 - 江西红色文化宣传网</title>
+    <!-- 修改CSS路径：确保style.css文件与HTML文件在同一目录 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航栏 -->
+    <header class="main-header">
+        <div class="container">
+            <!-- Logo区域 - 滚动时会隐藏 -->
+            <div class="logo-section">
+                <a href="#" class="logo">
+                    <h1><i class="fas fa-monument"></i> 红土情深</h1>
+                    <p class="tagline">江西红色文化数字展馆</p>
+                </a>
+            </div>
+
+            <!-- 菜单区域 - 滚动时会均匀分布 -->
+            <div class="menu-section">
+                <nav class="main-nav" id="mainNav">
+                    <ul>
+                        <li><a href="index.html" class="active"><i class="fas fa-home"></i> 首页</a></li>
+                        <li><a href="specials.html"><i class="fas fa-landmark"></i> 红色足迹</a></li>
+                        <li><a href="historical-timeline.html"><i class="fas fa-history"></i> 历史脉络</a></li>
+                        <li><a href="precious-images.html"><i class="fas fa-images"></i> 珍贵影像</a></li>
+                        <li><a href="guanyuwomen.html"><i class="fas fa-info-circle"></i> 关于我们</a></li>
+                    </ul>
+                    <!-- 汉堡菜单按钮 - 桌面端隐藏，移动端显示 -->
+                    <button class="nav-toggle" aria-label="切换导航菜单" aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄横幅区域 -->
+    <section class="hero" id="heroBanner">
+        <div class="hero-content">
+            <h2>星星之火，可以燎原</h2>
+            <p>探访革命摇篮，传承红色基因，江西这片红土地上的不朽传奇。</p>
+            <a href="specials.html" class="hero-btn">探索红色足迹</a>
+        </div>
+    </section>
+
+    <!-- 主要内容区域 -->
+    <main class=".text-content">
+        <section class="intro">
+			<div class="text-content">
+                <h2><i class="fas fa-flag"></i> 江西红色文化概览</h2>
+                <p>江西作为中国革命的三大摇篮，孕育了三大宝贵精神</p>
+                <p>井冈山精神：开创了"农村包围城市"的革命新路，核心是坚定信念、艰苦奋斗，实事求是、敢闯新路，依靠群众、勇于胜利。</p>
+                <p>苏区精神：诞生于以瑞金为中心的中央苏区，是中国共产党局部执政的伟大实践，核心是坚定信念、求真务实、一心为民、清正廉洁、艰苦奋斗、争创一流、无私奉献。</p>
+                <p>长征精神：江西于都等地是中央红军长征的出发地。长征精神的核心是为了理想信念和民族利益不怕牺牲、艰苦奋斗，坚持实事求是、紧密团结、依靠人民。</p>
+                <p>这些精神共同构成了中国共产党人红色基因和精神谱系的重要组成部分。</p>
+			</div>
+        </section>
+
+        <section class="featured-sections">
+            <h2>核心纪念地</h2>
+            <div class="card-container">
+                <article class="card">
+                    <img src="images/jinggangshan.jpg" alt="井冈山黄洋界">
+                    <div class="card-content">
+                        <h3>井冈山革命</h3>
+                        <p>中国第一个农村革命根据地，毛泽东同志在此提出"工农武装割据"思想。</p
+                        <a href="details.html" class="btn-card">了解更多</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/ruijin.jpg" alt="瑞金沙洲坝">
+                    <div class="card-content">
+                        <h3>瑞金·红色故都</h3>
+                        <p>中华苏维埃共和国临时中央政府所在地，共和国从这里走来。</p>
+                        <a href="details.html?id=2" class="btn-card">了解更多</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/nanchang.jpg" alt="南昌八一起义纪念馆">
+                    <div class="card-content">
+                        <h3>南昌起义</h3>
+                        <p>打响了武装反抗国民党反动派的第一枪，标志着人民军队的诞生。</p>
+                        <a href="details.html?id=3" class="btn-card">了解更多</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/yudu.jpg" alt="于都长征出发地">
+                    <div class="card-content">
+                        <h3>于都·长征出发地</h3>
+                        <p>中央红军长征的集结出发地，在这里，红军渡过了长征第一渡，开始了伟大的战略转移。</p>
+                        <a href="details.html?id=4" class="btn-card">了解更多</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-text">
+                © 2026 江西红色文化宣传网站 - 毕业设计项目 | 设计者：肖雅匀 | 指导老师：周金晶
+            </p>
+            <p class="footer-contact">
+                联系方式：<a href="tel:15079154351">15079154351</a> | 本网站内容仅供学习交流使用。
+            </p>
+        </div>
+    </footer>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="js/main.js"></script>
+</body>
+</html>

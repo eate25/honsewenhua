@@ -1,0 +1,258 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "SimSun", "Microsoft YaHei", serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #f8f8f8;
+    font-size: 16px;
+}
+
+/* 导航栏样式 */
+.navbar {
+    background-color: #b71c1c;
+    color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.logo i {
+    margin-right: 8px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    margin-left: 20px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #ffc107;
+}
+
+/* 主体内容样式 */
+.content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.title-section {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.title-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #b71c1c;
+    line-height: 1.3;
+}
+
+.title-section p {
+    font-size: 1.2rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* 正文区域样式 - 核心修改部分 */
+.text-section {
+    background-color: #fff;
+    padding: 40px 50px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 50px;
+}
+
+/* 大段落样式 - 首行缩进2字符 */
+.text-section p {
+    margin-bottom: 1.5em; /* 段落间距 */
+    text-indent: 2em; /* 首行缩进2字符 */
+    line-height: 1.8; /* 行距 */
+    font-size: 1.1rem; /* 字体稍大 */
+    text-align: justify; /* 两端对齐 */
+    color: #333;
+}
+
+/* 小标题样式 */
+.text-section h2 {
+    font-size: 1.8rem;
+    margin: 2.5em 0 1em; /* 标题上下间距更大 */
+    color: #8b0000;
+    border-left: 5px solid #b71c1c;
+    padding-left: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: #fff9f9;
+    border-radius: 0 4px 4px 0;
+    font-weight: bold;
+}
+
+.text-section h2:first-of-type {
+    margin-top: 0.5em;
+}
+
+/* 小段落样式（如有） */
+.text-section .sub-section {
+    margin-left: 2em;
+    margin-bottom: 1.5em;
+}
+
+.text-section .sub-section p {
+    text-indent: 0; /* 小段落无需缩进 */
+    margin-bottom: 0.8em;
+    font-size: 1.05rem;
+}
+
+/* 特殊内容样式 */
+.text-section blockquote {
+    border-left: 4px solid #d32f2f;
+    padding: 20px 25px;
+    margin: 2em 0;
+    background-color: #f9f9f9;
+    font-style: italic;
+    line-height: 1.7;
+    color: #555;
+    border-radius: 0 4px 4px 0;
+}
+
+.text-section blockquote:before {
+    content: "❝";
+    color: #d32f2f;
+    font-size: 2rem;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* 列表样式 */
+.text-section ul, 
+.text-section ol {
+    margin: 1.5em 0 1.5em 3em; /* 左缩进 */
+    line-height: 1.7;
+}
+
+.text-section li {
+    margin-bottom: 0.8em;
+    padding-left: 0.5em;
+}
+
+.text-section ul li:before {
+    content: "•";
+    color: #b71c1c;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.text-section ol {
+    counter-reset: item;
+    list-style: none;
+}
+
+.text-section ol li:before {
+    content: counter(item) ".";
+    counter-increment: item;
+    color: #b71c1c;
+    font-weight: bold;
+    display: inline-block;
+    width: 1.5em;
+    margin-left: -1.5em;
+}
+
+/* 页脚样式 */
+.footer {
+    background-color: #b71c1c;
+    color: #fff;
+    padding: 25px 0;
+    margin-top: 60px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .text-section {
+        padding: 30px 20px;
+    }
+    
+    .text-section p {
+        font-size: 1rem;
+        text-indent: 1.5em; /* 移动端缩进稍小 */
+    }
+    
+    .text-section h2 {
+        font-size: 1.5rem;
+        margin: 2em 0 1em;
+    }
+    
+    .title-section h1 {
+        font-size: 2rem;
+    }
+    
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .menu li {
+        margin: 5px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .text-section {
+        padding: 20px 15px;
+    }
+    
+    .text-section p {
+        text-indent: 1em;
+        font-size: 0.95rem;
+    }
+    
+    .content {
+        padding: 0 10px;
+    }
+}

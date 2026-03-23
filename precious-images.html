@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>珍贵影像 - 江西红色文化数字展馆</title>
+    <link rel="stylesheet" href="css/precious-images.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="main-header" id="mainHeader">
+        <div class="container">
+            <!-- 左侧：Logo + 珍贵影像文字（使用Font Awesome图标） -->
+            <div class="header-left">
+                <i class="fas fa-camera-retro"></i>
+                <span class="site-title">珍贵影像</span>
+            </div>
+
+            <!-- 右侧：其他导航按钮 -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="specials.html"><i class="fas fa-landmark"></i> 红色足迹</a></li>
+                    <li><a href="historical-timeline.html"><i class="fas fa-history"></i> 历史脉络</a></li>
+                    <li><a href="precious-images.html"><i class="fas fa-images"></i> 珍贵影像</a></li>
+                    <li><a href="guanyuwomen.html"><i class="fas fa-info-circle"></i> 关于我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面主体 -->
+    <main>
+        <!-- 搜索区域 -->
+        <section class="search-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-photo-video"></i> 珍贵影像资料库
+                </h2>
+                <p class="page-desc">
+                    探索江西红色革命的历史影像，重温那段波澜壮阔的革命岁月。这里收藏了南昌起义、井冈山斗争、苏区建设、长征出发等重要历史时刻的珍贵照片和影像资料。
+                </p>
+                
+                <!-- 搜索框 -->
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索影像标题或描述...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 侧边导航按钮 -->
+        <aside class="sidebar-nav">
+            <button class="side-btn active" data-target="all">全部</button>
+            <button class="side-btn" data-target="ningbo">南昌起义</button>
+            <button class="side-btn" data-target="jinggangshan">井冈山斗争</button>
+            <button class="side-btn" data-target="soviets">苏区建设</button>
+            <button class="side-btn" data-target="longmarch">长征出发</button>
+        </aside>
+
+        <!-- 南昌起义卡片区域 -->
+        <section id="ningbo" class="card-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-fire"></i> 南昌起义 · 光辉起点</h2>
+                <div class="card-grid">
+                    <div class="image-card">
+                        <img src="images/ningbo-1927.jpg" alt="南昌起义历史照片" class="card-image">
+                        <div class="card-content">
+                            <h3>南昌起义</h3>
+                            <p>1927年8月1日，南昌城头枪声打响，中国共产党独立领导武装斗争和创建革命军队的开始。</p>
+                            <a href="detail-nanchang.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/ningbo-soldiers.jpg" alt="起义军战士合影" class="card-image">
+                        <div class="card-content">
+                            <h3>起义军战士合影</h3>
+                            <p>起义胜利后，部分战士合影留念，展现了革命初期的英勇风貌。</p>
+                            <a href="zhanshiheying.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 井冈山斗争卡片区域 -->
+        <section id="jinggangshan" class="card-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-mountain"></i> 井冈山斗争 · 革命摇篮</h2>
+                <div class="card-grid">
+                    <div class="image-card">
+                        <img src="images/jinggangshan.jpg" alt="井冈山根据地" class="card-image">
+                        <div class="card-content">
+                            <h3>井冈山会师</h3>
+                            <p>1928年4月，毛泽东、朱德在井冈山胜利会师，标志着中国工农红军的初步形成。</p>
+                            <a href="jinggangshanhuishi.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/jinggangshan-soldiers.jpg" alt="红军战士训练" class="card-image">
+                        <div class="card-content">
+                            <h3>红军战士训练</h3>
+                            <p>在艰苦环境中坚持军事训练，为保卫革命根据地奠定坚实基础。</p>
+                            <a href="honjunzhanshi.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 苏区建设卡片区域 -->
+        <section id="soviets" class="card-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-landmark"></i> 苏区建设 · 政权初建</h2>
+                <div class="card-grid">
+                    <div class="image-card">
+                        <img src="images/ruijin-government.jpg" alt="瑞金苏维埃政府" class="card-image">
+                        <div class="card-content">
+                            <h3>瑞金中央政府旧址</h3>
+                            <p>中华苏维埃共和国临时中央政府所在地，共和国从这里走来。</p>
+                            <a href="ruijin.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/soviets-farm.jpg" alt="苏区农业生产" class="card-image">
+                        <div class="card-content">
+                            <h3>苏区农业生产</h3>
+                            <p>开展土地革命，组织农民生产自救，保障红军供给和人民生活。</p>
+                            <a href="suqunongye.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 长征出发卡片区域 -->
+        <section id="longmarch" class="card-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-route"></i> 长征出发 · 伟大远征</h2>
+                <div class="card-grid">
+                    <div class="image-card">
+                        <img src="images/longmarch-start.jpg" alt="长征出发仪式" class="card-image">
+                        <div class="card-content">
+                            <h3>长征出发仪式</h3>
+                            <p>1934年10月，中央红军从于都河出发，开始二万五千里长征。</p>
+                            <a href="changzhenchufa.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/longmarch-soldiers.jpg" alt="红军长征途中" class="card-image">
+                        <div class="card-content">
+                            <h3>红军长征途中</h3>
+                            <p>跨越千山万水，突破重重封锁，用生命和信仰铸就伟大征程。</p>
+                            <a href="changzhentuzhon.html" class="read-more">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="main-footer">
+        <div class="container">
+            © 2025 江西红色文化数字展馆 · 珍贵影像资料库 | 传承红色基因，弘扬革命精神
+        </div>
+    </footer>
+
+    <!-- 引入脚本 -->
+    <script src="js/precious-images.js"></script>
+</body>
+</html>
